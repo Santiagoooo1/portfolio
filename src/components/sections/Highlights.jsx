@@ -28,7 +28,12 @@ function Highlights() {
               {lang === 'es' ? project.title : project.titleEn}
             </h3>
 
-            <p>{project.description}</p>
+            <p>
+              {lang === 'es'
+                ? project.description
+                : project.descriptionEn || project.description}
+            </p>
+
 
             {project.tags && (
               <div className="tag-list">

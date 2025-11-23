@@ -3,7 +3,7 @@ import { useLanguage } from '../../context/LanguageContext';
 function Hero() {
   const { texts } = useLanguage();
 
-  const cvLink = '/pdfs/cv-es.pdf'; // usa el mismo para ES/EN, o crea otro si quieres
+  const cvLink = '/pdfs/cv-es.pdf';
 
   return (
     <section id="hero" className="section hero">

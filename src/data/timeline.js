@@ -22,7 +22,7 @@ export const timeline = [
     center: 'ULPGC',
     location: 'Las Palmas, Spain',
     type: 'education',
-    pdf: '/pdfs/tfg-analisis-espacial-voto.pdf',
+    pdf: '/pdfs/tfg.pdf',
   },
   {
     id: 'master-big-data',

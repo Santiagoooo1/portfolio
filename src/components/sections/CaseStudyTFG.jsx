@@ -186,7 +186,7 @@ function CaseStudyTFG() {
     ];
 
     const steps = lang === 'es' ? stepsEs : stepsEn;
-    const pdfUrl = '/pdfs/tfg-analisis-espacial-voto.pdf';
+    const pdfUrl = '/pdfs/tfg.pdf';
 
     return (
         <section className="section case-study">
